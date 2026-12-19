@@ -3,253 +3,164 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Termini e Condizioni</title>
+  <meta name="description" content="Termini e condizioni dei servizi Runnix.">
+  <title>Termini e condizioni | Runnix</title>
 
   <!-- Favicons -->
-  <link rel="icon" href="/icons/img_logo.png"/>
-  <link rel="apple-touch-icon" href="/icons/img_logo.png" />
+  <link rel="icon" href="/icons/img_logo.png">
+  <link rel="apple-touch-icon" href="/icons/img_logo.png">
 
-  <!-- Font + CSS globali (IDENTICI all’Home) -->
+  <!-- Font, navigazione e stile globale del sito Runnix -->
   <link rel="stylesheet" href="/css/main.css?v=1c9b263">
 
-  <!-- CSS essenziale -->
   <style>
     .legal-page {
-      padding: 80px 20px;
+      padding: clamp(40px, 7vw, 80px) 20px;
     }
 
     .legal-page .container {
       max-width: 900px;
       margin: 0 auto;
-
-      /* leggibilità */
       font-size: 1rem;
-      line-height: 1.7;
-
-      /* QUESTO FA ANDARE A CAPO SEMPRE */
-      white-space: pre-wrap;
+      line-height: 1.75;
       overflow-wrap: anywhere;
-      word-break: break-word;
+      word-break: normal;
     }
 
     .legal-page h1 {
-      font-size: 2rem;
-      margin-bottom: 24px;
+      margin: 0 0 1rem;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      line-height: 1.2;
     }
 
     .legal-page h2 {
-      font-size: 1.3rem;
-      margin: 40px 0 12px;
+      margin: clamp(2rem, 5vw, 2.75rem) 0 .75rem;
+      font-size: clamp(1.25rem, 3vw, 1.5rem);
+      line-height: 1.35;
+      scroll-margin-top: 6rem;
     }
 
-    .legal-page p {
-      margin-bottom: 16px;
+    .legal-page h3 {
+      margin: 1.5rem 0 .5rem;
+      font-size: 1.1rem;
+      line-height: 1.4;
+      scroll-margin-top: 6rem;
     }
 
-    .legal-page ul {
-      padding-left: 20px;
-      margin-bottom: 16px;
+    .legal-page p,
+    .legal-page ul,
+    .legal-page ol {
+      margin: 0 0 1rem;
+    }
+
+    .legal-page ul,
+    .legal-page ol {
+      padding-left: 1.5rem;
+    }
+
+    .legal-page li + li {
+      margin-top: .35rem;
+    }
+
+    .legal-page a {
+      overflow-wrap: anywhere;
+      text-underline-offset: .15em;
+    }
+
+    .legal-toc {
+      margin: 1.5rem 0 2rem;
+      padding: 1rem 1.25rem;
+      border: 1px solid currentColor;
+      border-radius: .5rem;
+    }
+
+    .legal-toc ol {
+      columns: 2;
+      column-gap: 2rem;
+      margin-bottom: 0;
+    }
+
+    .legal-toc li {
+      break-inside: avoid;
+      padding: .15rem 0;
+    }
+
+    .legal-note {
+      padding-left: 1rem;
+      border-left: 3px solid currentColor;
+    }
+
+    @media (max-width: 600px) {
+      .legal-page {
+        padding-right: 16px;
+        padding-left: 16px;
+      }
+
+      .legal-toc ol {
+        columns: 1;
+      }
     }
   </style>
 </head>
 
 <body>
-
-  <!-- Header caricato via JS -->
+  <!-- Header caricato via script condiviso -->
   <div id="site-header"></div>
 
-  <!-- Contenuto -->
-  <main class="legal-page">
-    <div class="container">
-
-<h1>TERMINI E CONDIZIONI DI RUNNIX</h1>
-Ultimo aggiornamento: 18 dicembre 2025
-Questi Termini e Condizioni (“Termini”) regolano l’accesso e l’uso dell’applicazione mobile Runnix e dei servizi correlati (collettivamente, i “Servizi”) da parte dell’utente (“Utente” o “tu”).
-
-1. Titolare del Servizio e contatti
-Il Servizio è fornito da Runnix, attualmente operato da persona fisica in fase di pre-costituzione societaria.
-Il Servizio è fornito da: Filippo D’agostini, con sede in Viale delle muracce, P.IVA/C.F. DGSFPP99P21E958C.
-Contatti: support@runnix.it.
-
-2. Ambito di applicazione e documenti collegati
-2.1. I presenti Termini si applicano all’App e a qualsiasi funzionalità, contenuto o servizio accessorio, inclusi eventuali siti, pagine, API o integrazioni rese disponibili da Runnix.
-2.2. L’uso dei Servizi è inoltre disciplinato dalla Privacy Policy, che costituisce parte integrante dei presenti Termini.
-2.3. In caso di conflitto tra i Termini e condizioni specifiche di una funzionalità (es. promozione, trial, contest), prevalgono le condizioni specifiche limitatamente a tale funzionalità.
-
-3. Accettazione dei Termini
-3.1. Utilizzando i Servizi dichiari di aver letto, compreso e accettato i Termini.
-3.2. Se non accetti i Termini, non devi utilizzare i Servizi.
-
-4. Definizioni
-Account: profilo personale dell’Utente.
-Contenuti: contenuti dell’App (testi, grafica, software, database, piani, KPI, report, marchi, ecc.).
-Contenuti dell’Utente: dati e materiali inseriti o generati tramite l’uso dell’App (es. log allenamenti, feedback, note, contenuti community).
-Piani di allenamento / Suggerimenti: output generati anche tramite sistemi automatizzati e/o AI sulla base dei dati disponibili.
-
-5. Requisiti di età
-5.1. I Servizi sono destinati esclusivamente a Utenti maggiorenni ai sensi della legge applicabile.
-5.2. Il Titolare può richiedere verifiche o sospendere l’Account in caso di dubbi ragionevoli sull’età dichiarata.
-
-6. Registrazione, account e sicurezza
-6.1. La registrazione è necessaria per utilizzare i Servizi (o parte sostanziale di essi).
-6.2. L’Utente si impegna a fornire dati corretti, aggiornati e completi e a mantenerli aggiornati.
-6.3. L’Utente è responsabile della riservatezza delle credenziali e di ogni attività svolta tramite il proprio Account.
-6.4. In caso di utilizzo non autorizzato dell’Account, l’Utente deve informare tempestivamente il Titolare.
-
-7. Chiusura dell’account
-7.1. L’Utente può richiedere la chiusura dell’Account tramite le funzionalità dell’App e/o contattando il Titolare ai recapiti indicati.
-7.2. Abbonamento attivo: qualora l’Utente abbia un abbonamento attivo, la chiusura dell’Account può essere subordinata alla previa disdetta dell’abbonamento tramite lo store (Apple/Google), salvo diversi obblighi inderogabili di legge.
-
-8. Descrizione del Servizio e finalità
-8.1. Runnix offre una piattaforma digitale per l’allenamento “ibrido” (forza + endurance + recupero) che può includere: piani personalizzati, adattamento progressivo, tracking, analisi KPI, report, dashboard, integrazioni con wearable e, se disponibili, funzioni community e gamification.
-8.2. Il Servizio può includere funzioni sperimentali, beta o soggette a modifiche.
-
-9. Avvertenza fondamentale: non è un servizio medico
-9.1. I Servizi hanno finalità informative, educative e di supporto all’allenamento sportivo.
-9.2. Runnix non è un dispositivo medico, non fornisce diagnosi, trattamenti o consulenze sanitarie e non sostituisce medico, fisioterapista o professionista sanitario.
-9.3. Prima di iniziare o modificare un programma di allenamento, l’Utente deve consultare un professionista sanitario, soprattutto in presenza di condizioni cliniche, infortuni, patologie o situazioni particolari.
-9.4. L’Utente dichiara di essere idoneo all’attività fisica e di utilizzare i Servizi sotto la propria esclusiva responsabilità.
-
-10. Intelligenza artificiale e decisioni automatizzate
-10.1. Runnix utilizza algoritmi e sistemi automatizzati/AI per elaborare dati e fornire piani, suggerimenti, adattamenti di volumi/intensità/recupero o proposte di sostituzione esercizi.
-10.2. Gli output dipendono dai dati disponibili e possono essere incompleti, non accurati o non adatti al singolo caso.
-10.3. L’Utente riconosce che tali output non sostituiscono il giudizio umano e devono essere valutati criticamente.
-10.4. L’Utente può interrompere o modificare l’allenamento suggerito se percepisce dolore, malessere, affaticamento eccessivo o segnali anomali.
-
-11. Dati, wearable e integrazioni di terze parti
-11.1. L’App può integrarsi con servizi/dispositivi di terzi (es. Apple Health, Garmin, Strava, Whoop e altri).
-11.2. Runnix non controlla tali terze parti e non garantisce accuratezza, completezza, disponibilità o continuità dei dati provenienti da esse.
-11.3. Interruzioni, errori di sincronizzazione, ritardi, perdite di dati o valori anomali possono influenzare i piani e le analisi; l’Utente accetta tale rischio.
-11.4. L’uso di servizi terzi può essere soggetto ai loro termini e policy, che l’Utente accetta di rispettare.
-11.1 Trattamento dei dati personali
-Il trattamento dei dati personali degli Utenti avviene nel rispetto della normativa applicabile in materia di protezione dei dati personali, inclusi il Regolamento (UE) 2016/679 (“GDPR”) e la normativa nazionale applicabile.
-Le modalità, finalità, basi giuridiche e diritti dell’Utente sono descritti in modo dettagliato nella Privacy Policy, che costituisce parte integrante dei presenti Termini.
-11.2  Tipologie di dati trattati tramite il Servizio
-Nell’ambito dell’utilizzo dei Servizi, Runnix può trattare, a titolo esemplificativo e non esaustivo: dati anagrafici e di contatto, dati di utilizzo dell’App; dati relativi all’attività fisica e sportiva (allenamenti, carichi, volumi, performance); dati fisiologici e biometrici forniti direttamente dall’Utente o tramite integrazioni con dispositivi e servizi di terze parti (es. frequenza cardiaca, HRV, VO₂max, sonno, stress); feedback soggettivi inseriti dall’Utente; metadati tecnici e statistici.
-11.3 Utilizzo dei dati per funzionalità di intelligenza artificiale
-L’Utente riconosce e accetta che Runnix utilizza sistemi automatizzati e tecnologie di intelligenza artificiale e machine learning per: generare piani di allenamento personalizzati; adattare automaticamente carichi, volumi, intensità e recupero; elaborare analisi, previsioni e suggerimenti; migliorare l’accuratezza, l’affidabilità e l’efficacia del Servizio.
-11.4 Utilizzo dei dati per miglioramento e addestramento dei modelli
-Nei limiti consentiti dalla legge e secondo quanto indicato nella Privacy Policy, Runnix può utilizzare i dati raccolti: in forma aggregata e/o anonimizzata; e, ove necessario, anche in forma pseudonimizzata, al fine di: sviluppare, addestrare, testare e migliorare modelli previsionali e algoritmi di intelligenza artificiale; migliorare le funzionalità esistenti e svilupparne di nuove; effettuare analisi statistiche e di ricerca interna. Tali trattamenti non hanno finalità di profilazione commerciale invasiva né di cessione dei dati a terzi per finalità autonome.
-11.5 Dati sanitari e consenso dell’Utente
-Laddove i dati trattati rientrino nelle categorie particolari di dati personali ai sensi dell’art. 9 GDPR (es. dati relativi alla salute): il trattamento avviene esclusivamente per le finalità descritte; è basato sul consenso esplicito dell’Utente, prestato tramite l’App e revocabile in qualsiasi momento; il mancato conferimento o la revoca del consenso può comportare la limitazione o l’impossibilità di utilizzare alcune funzionalità del Servizio.
-11.6 Conservazione, sicurezza e minimizzazione
-Runnix adotta misure tecniche e organizzative adeguate per garantire la sicurezza, l’integrità e la riservatezza dei dati trattati, in conformità ai principi di: minimizzazione; limitazione della finalità; protezione dei dati by design e by default.
-11.7  Diritti dell’Utente
-L’Utente può esercitare in qualsiasi momento i diritti previsti dal GDPR (accesso, rettifica, cancellazione, limitazione, opposizione, portabilità), secondo le modalità indicate nella Privacy Policy.
-
-12. Uso ammesso e divieti
-12.1. L’Utente si impegna a usare i Servizi in modo lecito e conforme ai Termini.
-12.2. È vietato, a titolo esemplificativo:
-usare i Servizi per scopi illeciti, fraudolenti o dannosi;
-aggirare misure di sicurezza, estrarre dati con scraping, reverse engineering, decompilare, alterare o interferire con l’App;
-rivendere, concedere in sublicenza, rendere disponibile a terzi l’accesso al Servizio senza autorizzazione;
-caricare contenuti illeciti, offensivi, diffamatori, discriminatori, o che violino diritti di terzi;
-usare l’App in modo tale da compromettere stabilità, prestazioni o integrità del Servizio.
-
-13. Contenuti del Titolare e proprietà intellettuale
-13.1. Tutti i diritti su App, software, marchi, loghi, contenuti e database sono del Titolare o dei licenzianti.
-13.2. È concessa all’Utente una licenza limitata, personale, non esclusiva, non trasferibile e revocabile per usare l’App per finalità personali e non commerciali.
-
-14. Contenuti forniti dall’Utente (UGC) e licenza
-14.1. L’Utente mantiene la titolarità dei propri Contenuti dell’Utente.
-14.2. L’Utente concede a Runnix una licenza non esclusiva, mondiale, gratuita, trasferibile e sublicenziabile solo nella misura necessaria a: fornire e far funzionare i Servizi, memorizzare, elaborare e visualizzare i dati, generare report, statistiche e piani, gestire eventuali funzioni community (se presenti).
-14.3. L’Utente garantisce di avere i diritti necessari sui Contenuti dell’Utente e che essi non violano diritti di terzi.
-
-15. Community, moderazione e rimozione contenuti
-15.1. Se e quando attivate, le funzioni community consentono la condivisione di contenuti tra Utenti.
-15.2. Runnix può (ma non è obbligata a) monitorare, moderare, rimuovere o limitare contenuti o Account che violino Termini, legge o policy interne.
-15.3. Runnix non è responsabile dei contenuti pubblicati dagli Utenti e non garantisce che siano accurati, affidabili o appropriati.
-
-16. Requisiti tecnici e aggiornamenti
-16.1. Per utilizzare i Servizi, il dispositivo dell’Utente deve essere di uso comune e aggiornato; alcune funzionalità possono richiedere versioni minime del sistema operativo o hardware compatibile.
-16.2. L’Utente si impegna a installare gli aggiornamenti dell’App resi disponibili, necessari a mantenere funzionalità, sicurezza e compatibilità.
-16.3. Il mancato aggiornamento può comportare malfunzionamenti, perdita di compatibilità o impossibilità di usare il Servizio.
-
-17. Modifica del Servizio e del prodotto digitale
-17.1. Runnix può modificare, aggiornare, rimuovere o aggiungere funzionalità, contenuti e modalità operative del Servizio, anche per motivi tecnici, di sicurezza, legali o di miglioramento.
-17.2. Qualora una modifica incida in modo significativo sull’accesso o sull’uso, Runnix potrà informare l’Utente con mezzi ragionevoli (es. in-app, email), nei limiti previsti dalla legge.
-
-18. Prezzi, acquisti in-app e comunicazioni
-18.1. I prezzi sono indicati nell’App e, ove applicabile, comprensivi di imposte e costi.
-18.2. Le comunicazioni relative ad acquisti/abbonamenti possono essere inviate all’email associata all’Account (oltre a quelle gestite dagli store).
-
-19. Pagamenti tramite terze parti
-19.1. I pagamenti sono elaborati da terze parti (es. Apple App Store, Google Play Store) e Runnix non raccoglie né conserva i dati completi di pagamento.
-19.2. Per contestazioni su addebiti, rinnovi o gestione del metodo di pagamento, l’Utente deve fare riferimento alle procedure dello store competente, salvo quanto previsto dalla legge.
-
-20. Abbonamenti
-20.1. L’App può offrire abbonamenti a tempo determinato (es. mensile/annuale) con rinnovo automatico, salvo disdetta.
-20.2. La disdetta deve avvenire tramite lo store (Apple/Google) prima della data di rinnovo; in tal caso l’abbonamento non sarà rinnovato alla scadenza.
-20.3. Runnix può inviare promemoria sul rinnovo e indicazioni sulla disdetta; l’effettiva gestione resta in capo allo store.
-20.4. Runnix si riserva il diritto di risolvere o sospendere l’abbonamento per giusta causa (es. violazioni dei Termini, abuso del Servizio, frodi, ragioni legali o tecniche).
-
-21. Periodo di prova, promozioni e sconti
-21.1. Se previsto, un periodo di prova può essere soggetto alle condizioni mostrate nell’App e/o nello store.
-21.2. Salvo diversa indicazione nello store o nell’App, al termine del trial l’abbonamento può convertire automaticamente in piano a pagamento secondo le regole dello store.
-21.3. Promozioni e sconti, se disponibili, sono disciplinati dalle condizioni rese note nell’App e/o nello store e possono essere modificati o revocati.
-
-22. Diritto di recesso (consumatori UE) e eccezioni per contenuti/servizi digitali
-22.1. Se l’Utente è un consumatore UE, può avere diritto di recesso nei casi previsti dalla legge.
-22.2. Tuttavia, per i contenuti digitali e/o servizi digitali con esecuzione immediata, il diritto di recesso può essere escluso o perdere efficacia quando l’esecuzione è iniziata, nei limiti consentiti dalla normativa applicabile, anche in relazione al consenso espresso tramite lo store e/o l’App.
-22.3. Eventuali dettagli applicabili sono quelli previsti dalle norme inderogabili e dalle condizioni dello store tramite cui è avvenuto l’acquisto.
-
-23. Garanzie legali di conformità per contenuti/servizi digitali (UE)
-23.1. Ai consumatori UE si applicano le garanzie legali di conformità previste dalla normativa vigente per contenuti e servizi digitali.
-23.2. Runnix non esclude né limita diritti inderogabili riconosciuti dalla legge ai consumatori.
-
-24. Esclusione di garanzie (nei limiti di legge)
-24.1. Salvo quanto inderogabilmente previsto dalla legge, i Servizi sono forniti “così come sono” e “come disponibili”.
-24.2. Runnix non garantisce che i Servizi siano privi di errori, ininterrotti, sempre disponibili, o che producano risultati specifici (sportivi o di salute).
-24.3. Runnix non garantisce l’accuratezza dei dati provenienti da terze parti o inseriti dall’Utente.
-
-25. Limitazione di responsabilità (nei limiti di legge)
-25.1. Nella misura massima consentita, Runnix non è responsabile per: infortuni, danni fisici, malesseri, overtraining, perdita di performance, danni indiretti, perdita di dati, perdita di profitti o danni consequenziali derivanti dall’uso o dall’impossibilità di usare i Servizi.
-25.2. L’Utente riconosce che l’attività fisica comporta rischi intrinseci e utilizza i Servizi a proprio rischio.
-25.3. In ogni caso, ove la responsabilità non sia legalmente escludibile, l’eventuale responsabilità del Titolare sarà limitata nei massimi termini consentiti dalla legge e, se applicabile, non potrà eccedere quanto pagato dall’Utente nei 3 mesi precedenti l’evento dannoso (inseribile se vuoi una cap).
-
-26. Manleva
-L’Utente accetta di manlevare e tenere indenne Runnix da reclami, danni, perdite, responsabilità, costi e spese (incluse ragionevoli spese legali) derivanti da: (i) uso illecito o improprio dei Servizi; (ii) violazione dei Termini; (iii) violazione di diritti di terzi; (iv) Contenuti dell’Utente.
-
-27. Sospensione e cessazione
-27.1. Runnix può sospendere o cessare l’accesso ai Servizi, in tutto o in parte, in caso di violazioni dei Termini, obblighi legali, rischi di sicurezza, frodi o abuso.
-27.2. In caso di cessazione, alcune disposizioni dei Termini che per loro natura devono sopravvivere (es. IP, limitazioni responsabilità, manleva) continueranno ad applicarsi.
-
-28. Pubblicità e risorse di terzi
-Se l’App mostra inserzioni di terzi, l’interazione con tali contenuti avviene sotto la responsabilità dell’Utente. Runnix non risponde di contenuti, offerte o pratiche di terzi.
-
-29. Legge applicabile e foro competente
-29.1. I Termini sono regolati dalla legge del luogo in cui ha sede il Titolare, salvo norme inderogabili a tutela dei consumatori.
-29.2. Per i consumatori, il foro competente è quello previsto dalle norme applicabili (tipicamente quello di residenza/domicilio del consumatore).
-29.3. Per Utenti non consumatori, il foro competente è quello del luogo in cui ha sede il Titolare, salvo diversa indicazione.
-
-30. Risoluzione amichevole delle controversie
-Prima di avviare azioni legali, ti invitiamo a contattarci a support@runnix.it descrivendo il problema: cercheremo di risolverlo nel più breve tempo possibile (indicativamente entro 2 giorni lavorativi).
-
-31. Modifiche ai Termini
-31.1. Runnix può modificare i Termini per motivi legali, tecnici o di evoluzione del Servizio.
-31.2. Le modifiche saranno comunicate con mezzi ragionevoli (in-app, email) e indicheranno la data di efficacia.
-31.3. Se l’Utente continua a usare i Servizi dopo l’entrata in vigore, le modifiche si intendono accettate, salvo diritti inderogabili dei consumatori.
-
-32. Clausole finali
-32.1. Se una clausola è invalida o inefficace, le restanti rimangono valide.
-32.2. I Termini costituiscono l’intero accordo tra Utente e Titolare in merito ai Servizi.
-
-Allegato A – Termini App Store e Google Play (clausola di compatibilità)
-
-A.1. L’Utente riconosce che Apple e Google possono applicare termini ulteriori relativi a download, aggiornamenti, pagamenti, rimborsi e gestione degli abbonamenti.
-
-A.2. In caso di discrepanza operativa sulla gestione dell’abbonamento (rinnovo/disdetta/rimborsi), prevalgono le procedure dello store tramite cui è stato acquistato l’abbonamento, fatti salvi i diritti inderogabili dell’Utente previsti dalla legge.
-
-
-
-
-    </div>
-  </main>
-
-
-  <!-- Footer via partial -->
-  <div id="site-footer"></div>
-
-  <script src="/main.js" defer></script>
-</body>
-</html>
+  <main class="legal-page"><div class="container"><h1>Termini e condizioni di Runnix</h1><p>Versione proposta 1.0</p><nav class="legal-toc" aria-label="Indice dei Termini"><ol><li><a href="#articolo-1">1. Identità del fornitore e recapiti</a></li><li><a href="#articolo-2">2. Oggetto e ambito contrattuale</a></li><li><a href="#articolo-3">3. Conclusione del contratto</a></li><li><a href="#articolo-4">4. Requisiti di età</a></li><li><a href="#articolo-5">5. Account personale</a></li><li><a href="#articolo-6">6. Funzionalità del servizio</a></li><li><a href="#articolo-7">7. Fitness, benessere e limiti del servizio</a></li><li><a href="#articolo-8">8. Piani e suggerimenti sportivi</a></li><li><a href="#articolo-9">9. Intelligenza artificiale</a></li><li><a href="#articolo-10">10. Indicatori e profilazione</a></li><li><a href="#articolo-11">11. Integrazioni esterne</a></li><li><a href="#articolo-12">12. Uso lecito</a></li><li><a href="#articolo-13">13. Proprietà intellettuale</a></li><li><a href="#articolo-14">14. Contenuti dell’utente</a></li><li><a href="#articolo-15">15. Condivisione e community</a></li><li><a href="#articolo-16">16. Requisiti tecnici</a></li><li><a href="#articolo-17">17. Continuità del servizio</a></li><li><a href="#articolo-18">18. Prezzi e acquisti</a></li><li><a href="#articolo-19">19. Abbonamenti e rinnovi</a></li><li><a href="#articolo-20">20. Prove e promozioni</a></li><li><a href="#articolo-21">21. Recesso del consumatore</a></li><li><a href="#articolo-22">22. Conformità dei servizi digitali</a></li><li><a href="#articolo-23">23. Modifiche del servizio</a></li><li><a href="#articolo-24">24. Cancellazione dell’account</a></li><li><a href="#articolo-25">25. Responsabilità</a></li><li><a href="#articolo-26">26. Diritti di terzi</a></li><li><a href="#articolo-27">27. Sospensione e cessazione</a></li><li><a href="#articolo-28">28. Servizi di terzi</a></li><li><a href="#articolo-29">29. Legge applicabile e foro</a></li><li><a href="#articolo-30">30. Reclami e controversie</a></li><li><a href="#articolo-31">31. Modifiche ai Termini</a></li><li><a href="#articolo-32">32. Disposizioni finali</a></li><li><a href="#articolo-33">Allegato — Modulo facoltativo di recesso</a></li></ol></nav>
+<section id="articolo-1"><h2>1. Identità del fornitore e recapiti</h2><p>Runnix è un servizio digitale fornito da OAKLINE SOCIETÀ A RESPONSABILITÀ LIMITATA SEMPLIFICATA, con sede legale in Via delle Muracce 30, 00072 Ariccia (RM), Italia, codice fiscale e partita IVA 18646221004, di seguito denominata Oakline. Per informazioni sul servizio, reclami e assistenza è possibile scrivere a support@runnix.it. Per le richieste concernenti il trattamento dei dati personali è disponibile privacy@runnix.it.</p></section>
+<section id="articolo-2"><h2>2. Oggetto e ambito contrattuale</h2><p>I presenti Termini disciplinano il rapporto contrattuale relativo all’accesso e all’utilizzo dell’applicazione Runnix e dei servizi digitali ad essa collegati, nella misura in cui siano effettivamente offerti da Oakline. Le condizioni specifiche di un’offerta, comunicate prima dell’ordine, integrano il contratto per il solo servizio interessato. Restano applicabili le disposizioni inderogabili della normativa pertinente.</p>
+<p>L’informativa sulla privacy descrive separatamente il trattamento dei dati personali ed è consultabile alla pagina https://runnix.site/policy/policy_index.html. L’accettazione dei Termini non costituisce consenso al trattamento di dati per finalità facoltative.</p></section>
+<section id="articolo-3"><h2>3. Conclusione del contratto</h2><p>Prima della registrazione e dell’acquisto l’utente deve poter consultare e conservare i Termini. L’accettazione avviene mediante una scelta espressa nel percorso di registrazione o acquisto pertinente. Prima di un ordine che comporti un obbligo di pagamento sono comunicati il prezzo complessivo, la durata, le condizioni di rinnovo e le caratteristiche essenziali del servizio.</p>
+<p>L’utente deve verificare i dati dell’ordine prima di confermarlo. La conferma contrattuale è fornita su un supporto durevole nei casi e con le modalità previsti dalla legge. Le condizioni applicabili a un acquisto restano quelle comunicate al momento della conclusione, salvo modifiche validamente introdotte.</p></section>
+<section id="articolo-4"><h2>4. Requisiti di età e accesso dei minori</h2><p>Il servizio è destinato a persone di almeno 14 anni. Gli utenti tra 14 e 17 anni possono accedere con il coinvolgimento e la supervisione di chi esercita la responsabilità genitoriale, attraverso il percorso previsto per la loro età. I minori di 14 anni non possono registrarsi o utilizzare il servizio.</p><p>Per i minori si applicano le norme sulla capacità di contrattare e sulla rappresentanza. Gli acquisti richiedono l’intervento o l’autorizzazione del rappresentante nei casi previsti dalla legge. Le funzionalità IA sono disponibili soltanto quando ricorrono i requisiti di protezione e autorizzazione applicabili.</p><p>Per informazioni sui requisiti di accesso è possibile scrivere a <a href="mailto:support@runnix.it">support@runnix.it</a>.</p></section>
+<section id="articolo-5"><h2>5. Account personale</h2><p>L’account è personale. L’utente deve fornire informazioni corrette, aggiornare i dati quando necessario e custodire le credenziali con attenzione. Non è consentito condividere l’accesso con soggetti non autorizzati. In caso di sospetto utilizzo abusivo è opportuno informare tempestivamente l’assistenza e adottare le misure di sicurezza disponibili.</p>
+<p>Oakline rimane responsabile delle misure di sicurezza e degli obblighi che le competono. La responsabilità dell’utente per un evento va valutata considerando le circostanze concrete e le norme applicabili.</p></section>
+<section id="articolo-6"><h2>6. Funzionalità del servizio</h2><p>Runnix mette a disposizione strumenti per la registrazione delle attività, la pianificazione sportiva, la visualizzazione di dati e l’elaborazione di indicatori relativi all’allenamento e al recupero. Possono essere disponibili funzionalità informative sulla nutrizione e un assistente basato su intelligenza artificiale.</p>
+<p>La disponibilità dipende dalle caratteristiche del dispositivo, dalla versione del servizio, dalle autorizzazioni e dal piano acquistato. Le caratteristiche essenziali delle funzionalità a pagamento sono indicate prima dell’acquisto. Le funzionalità sperimentali sono identificate come tali quando offerte.</p></section>
+<section id="articolo-7"><h2>7. Fitness, benessere e limiti del servizio</h2><p>Le informazioni fornite hanno finalità sportive, educative e di benessere generale. Runnix non è destinato alla diagnosi di patologie, alla prescrizione di terapie o alla sostituzione di professionisti sanitari.</p>
+<p>L’attività fisica comporta rischi che dipendono dalla condizione individuale, dall’ambiente e dalle modalità di esecuzione. Prima di iniziare o modificare un programma, chi abbia dubbi sull’idoneità o condizioni particolari dovrebbe rivolgersi a un professionista sanitario. In presenza di dolore, malessere o sintomi anomali è opportuno interrompere l’attività e richiedere una valutazione appropriata.</p>
+<p>Queste avvertenze non escludono le responsabilità del fornitore previste dalla legge.</p></section>
+<section id="articolo-8"><h2>8. Piani e suggerimenti sportivi</h2><p>I piani possono essere elaborati sulla base delle informazioni inserite dall’utente e delle fonti autorizzate. La qualità delle indicazioni dipende dalla completezza, accuratezza e attualità dei dati disponibili.</p>
+<p>L’utente può adattare o interrompere una sessione tenendo conto delle proprie condizioni e delle indicazioni di professionisti qualificati. Il servizio non garantisce il raggiungimento di uno specifico risultato sportivo, estetico o di benessere.</p></section>
+<section id="articolo-9"><h2>9. Intelligenza artificiale</h2><p>Il Coach può utilizzare sistemi di intelligenza artificiale per interpretare richieste e generare risposte, spiegazioni o proposte di allenamento. L’utente viene informato della natura automatizzata dell’interazione. Le risposte possono essere inesatte, incomplete o non aggiornate e devono essere valutate criticamente.</p>
+<p>L’eventuale invio di dati a fornitori esterni di IA è disciplinato dall’informativa privacy e dalle autorizzazioni applicabili. La generazione di una risposta non autorizza automaticamente il riutilizzo dei dati per addestrare modelli generali. L’utente non deve comunicare credenziali, documenti clinici o informazioni di terzi non necessarie.</p></section>
+<section id="articolo-10"><h2>10. Indicatori e profilazione</h2><p>Gli indicatori di prontezza, recupero, sforzo, sonno, energia, stress e balance costituiscono elaborazioni informative dipendenti dai dati disponibili. Possono essere influenzati da errori di misurazione, dati mancanti e differenze individuali. Non costituiscono valutazioni cliniche.</p>
+<p>La personalizzazione automatizzata può comportare profilazione ai sensi della normativa privacy. Finalità, basi giuridiche, destinatari e diritti sono descritti nell’informativa dedicata.</p></section>
+<section id="articolo-11"><h2>11. Integrazioni esterne</h2><p>L’utente può autorizzare il collegamento ai servizi effettivamente supportati. Le integrazioni dipendono dalle interfacce e dalle condizioni dei rispettivi fornitori. Ritardi, indisponibilità e differenze nei dati di origine possono influenzare la sincronizzazione.</p>
+<p>L’utente può revocare i permessi presso la fonte o mediante i controlli disponibili in Runnix. Lo scollegamento non implica necessariamente la rimozione dei dati già importati. Per la loro gestione si applica l’informativa privacy.</p></section>
+<section id="articolo-12"><h2>12. Uso lecito</h2><p>L’utente si impegna a utilizzare il servizio in conformità alla legge e ai presenti Termini. È vietato accedere senza autorizzazione ad account o sistemi altrui, interferire con la sicurezza, distribuire software dannoso, automatizzare accessi abusivi o utilizzare il servizio per violare diritti di terzi.</p>
+<p>Restano ferme le facoltà riconosciute da disposizioni inderogabili, comprese quelle relative all’interoperabilità del software.</p></section>
+<section id="articolo-13"><h2>13. Proprietà intellettuale</h2><p>Il software, i marchi, le interfacce e i contenuti originali sono tutelati dai diritti dei rispettivi titolari. All’utente è concessa una licenza personale e non esclusiva per utilizzare il servizio secondo il contratto.</p>
+<p>La licenza non attribuisce il diritto di rivendere accessi, distribuire il software o utilizzare i marchi senza autorizzazione. Restano consentiti gli usi previsti dalla legge.</p></section>
+<section id="articolo-14"><h2>14. Contenuti dell’utente</h2><p>L’utente conserva i diritti sui contenuti che inserisce e deve avere titolo per comunicarli. Nella misura necessaria a erogare le funzionalità richieste, autorizza Oakline a memorizzarli, elaborarli e visualizzarli secondo le finalità contrattuali e l’informativa privacy.</p>
+<p>L’autorizzazione non comprende automaticamente il marketing o l’addestramento di modelli generali. Eventuali ulteriori utilizzi richiedono una base giuridica appropriata.</p></section>
+<section id="articolo-15"><h2>15. Condivisione e community</h2><p>Qualora siano disponibili funzioni di condivisione, l’utente deve verificare i destinatari e la visibilità prima di pubblicare. È vietato diffondere dati di terzi senza titolo o contenuti illeciti. Oakline può adottare misure proporzionate di moderazione nei casi previsti dalla legge e dal contratto.</p></section>
+<section id="articolo-16"><h2>16. Requisiti tecnici</h2><p>L’utilizzo richiede dispositivi, sistemi operativi e connessioni compatibili. I costi di connessione dipendono dal contratto dell’utente con il proprio operatore.</p>
+<p>Oakline comunica gli aggiornamenti necessari alla conformità e sicurezza nei termini previsti dalla normativa. Il mancato aggiornamento può incidere sul funzionamento nei limiti in cui ciò sia effettivamente conseguenza dell’omissione dell’utente adeguatamente informato.</p></section>
+<section id="articolo-17"><h2>17. Continuità del servizio</h2><p>Possono verificarsi interruzioni per manutenzione, aggiornamenti o problemi tecnici. Oakline adotta misure ragionevoli per prevenire e gestire gli inconvenienti, rispettando gli obblighi di conformità e le garanzie legali.</p></section>
+<section id="articolo-18"><h2>18. Prezzi e acquisti</h2><p>Il prezzo e le condizioni economiche sono indicati prima dell’ordine, comprese le imposte applicabili. Gli acquisti tramite store sono elaborati dal relativo operatore secondo le condizioni comunicate nel percorso di pagamento.</p>
+<p>Le condizioni dello store disciplinano i servizi di pagamento che esso gestisce. Restano salvi i diritti inderogabili dell’utente nei confronti del professionista responsabile della prestazione.</p></section>
+<section id="articolo-19"><h2>19. Abbonamenti e rinnovi</h2><p>Gli abbonamenti possono avere durata mensile o annuale secondo l’offerta selezionata. Il rinnovo automatico, ove previsto, è indicato prima dell’acquisto con il prezzo e la periodicità.</p>
+<p>L’utente può gestire il rinnovo tramite le impostazioni del canale di acquisto. La disdetta evita i rinnovi successivi secondo le condizioni comunicate. La cancellazione dell’account Runnix e la disdetta di uno store sono operazioni distinte.</p></section>
+<section id="articolo-20"><h2>20. Prove e promozioni</h2><p>Le offerte di prova indicano durata, condizioni di accesso, prezzo successivo e modalità di disdetta prima dell’attivazione. Le promozioni sono soggette alle condizioni comunicate per ciascuna iniziativa. Le modifiche non pregiudicano i diritti già acquisiti.</p></section>
+<section id="articolo-21"><h2>21. Recesso del consumatore</h2><p>Il consumatore può recedere nei casi previsti dal Codice del consumo, normalmente entro quattordici giorni dalla conclusione del contratto di servizi. Il termine e le eventuali eccezioni dipendono dalla natura della prestazione e dalle condizioni previste dalla legge.</p>
+<p>L’avvio dell’esecuzione durante il periodo di recesso richiede le richieste e le informazioni previste dalla normativa. Per i contenuti digitali non forniti su supporto materiale, la perdita del diritto richiede il rispetto delle specifiche condizioni di legge, comprese le manifestazioni di volontà e la conferma pertinenti.</p>
+<p>Il recesso può essere comunicato a support@runnix.it o alla sede legale di Oakline mediante dichiarazione inequivoca. È possibile utilizzare il modulo riportato in calce. I rimborsi sono gestiti nei termini e con i mezzi previsti dalla legge.</p></section>
+<section id="articolo-22"><h2>22. Conformità dei servizi digitali</h2><p>Ai consumatori spettano le garanzie legali di conformità previste dal Codice del consumo. In caso di difetto, l’utente può contattare l’assistenza per ottenere i rimedi applicabili, compreso il ripristino della conformità e, quando ne ricorrano le condizioni, la riduzione del prezzo o la risoluzione.</p></section>
+<section id="articolo-23"><h2>23. Modifiche del servizio</h2><p>Oakline può apportare modifiche per ragioni legittime, quali sicurezza, adeguamento normativo, compatibilità e sviluppo tecnico, nel rispetto delle condizioni previste dalla legge. Le modifiche che incidono negativamente sull’accesso o sull’utilizzo sono comunicate con le modalità e il preavviso richiesti.</p>
+<p>Quando previsto, il consumatore può risolvere il contratto senza costi nei termini stabiliti dalla normativa. Le modifiche non comportano rinuncia ai diritti inderogabili.</p></section>
+<section id="articolo-24"><h2>24. Cancellazione dell’account</h2><p>L’utente può richiedere la cancellazione tramite i canali disponibili o scrivendo all’assistenza. La gestione dei dati personali associati è descritta nell’informativa privacy. Possono essere conservati dati limitati quando sussistano obblighi legali o altre ragioni giustificate.</p>
+<p>La cancellazione dell’account non interrompe necessariamente il rinnovo presso gli store. L’utente deve verificare la gestione dell’abbonamento nel canale utilizzato per l’acquisto. La cancellazione non può essere subordinata alla rinuncia a diritti previsti dalla legge.</p></section>
+<section id="articolo-25"><h2>25. Responsabilità</h2><p>La responsabilità delle parti è disciplinata dalla legge applicabile. Nessuna clausola esclude o limita responsabilità che non possano essere escluse o limitate, incluse quelle per dolo o colpa grave e quelle tutelate da norme inderogabili sui consumatori.</p>
+<p>La valutazione di eventuali danni tiene conto del nesso causale, delle circostanze e delle disposizioni applicabili. Le informazioni sportive e le stime automatizzate presentano limiti che l’utente è invitato a considerare.</p></section>
+<section id="articolo-26"><h2>26. Diritti di terzi</h2><p>L’utente risponde delle proprie violazioni nei limiti previsti dalla legge. Eventuali richieste di terzi saranno valutate in relazione alla condotta effettiva e alle responsabilità di ciascuna parte.</p></section>
+<section id="articolo-27"><h2>27. Sospensione e cessazione</h2><p>In caso di frode, abuso, violazione dei Termini o rischio concreto per la sicurezza, Oakline può adottare misure proporzionate. Ove possibile comunica le ragioni e consente all’utente di presentare chiarimenti. Restano salvi i diritti al rimborso o ad altri rimedi previsti dalla legge.</p></section>
+<section id="articolo-28"><h2>28. Servizi di terzi</h2><p>I servizi esterni sono soggetti alle rispettive condizioni. Oakline non controlla le decisioni operative dei terzi, fermo restando il rispetto degli obblighi che le competono rispetto alle prestazioni contrattuali offerte.</p></section>
+<section id="articolo-29"><h2>29. Legge applicabile e foro</h2><p>Il contratto è regolato dalla legge italiana, fatte salve le protezioni inderogabili riconosciute al consumatore dalla legge del paese di residenza abituale ove applicabili. Per i consumatori si applica il foro individuato dalle norme inderogabili. Per i rapporti non consumeristici valgono le regole ordinarie di competenza, salvo accordi validamente conclusi.</p></section>
+<section id="articolo-30"><h2>30. Reclami e controversie</h2><p>Per presentare un reclamo è possibile scrivere a support@runnix.it indicando gli elementi necessari a identificare la richiesta. L’utente può ricorrere ai rimedi giudiziari e agli strumenti di risoluzione alternativa applicabili. Il contatto con l’assistenza è facoltativo e non limita l’accesso alla giustizia.</p></section>
+<section id="articolo-31"><h2>31. Modifiche ai Termini</h2><p>Le modifiche sono comunicate con modalità adeguate alla loro natura, indicando data di efficacia e conseguenze. Quando richiesto, l’accettazione è acquisita mediante una nuova manifestazione di volontà. Il semplice utilizzo successivo non comporta rinuncia a diritti inderogabili.</p></section>
+<section id="articolo-32"><h2>32. Disposizioni finali</h2><p>L’eventuale invalidità di una clausola non pregiudica le restanti disposizioni nei limiti consentiti dalla legge. Le condizioni specifiche di un’offerta integrano il contratto per il relativo oggetto. L’utente può conservare una copia dei Termini applicabili al proprio acquisto.</p></section>
+<section id="articolo-33"><h2>Allegato — Modulo facoltativo di recesso</h2><p>Destinatario OAKLINE SOCIETÀ A RESPONSABILITÀ LIMITATA SEMPLIFICATA, Via delle Muracce 30, 00072 Ariccia (RM), Italia, support@runnix.it.</p>
+<p>Comunico il recesso dal contratto relativo a [servizio], concluso il [data]. Nome e indirizzo del consumatore [dati]. Data [data]. Firma, se il modulo è inviato su carta [firma].</p></section>
+<p><a href="/policy/policy_index.html">Informativa privacy</a></p></div></main><div id="site-footer"></div><script src="/main.js" defer></script></body></html>
