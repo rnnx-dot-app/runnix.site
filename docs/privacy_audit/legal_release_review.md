@@ -13,3 +13,7 @@ Confermare titolarità effettiva Oakline, recapiti, età minima contrattuale e c
 
 ## Verifiche statiche
 Nessun ID duplicato o collegamento interno mancante nelle copie preparate. Verifica visiva e pubblicazione non eseguite. Nessuna modifica ad app o Firebase. Non integrare nel ramo di pubblicazione prima di aver risolto le informazioni sostanziali mancanti.
+
+## Decisioni del founder
+Ammesso l’obiettivo di accesso anche ai minori con supervisione quando appropriata. Età minima, flusso di verifica, consenso genitoriale e capacità contrattuale restano da definire per paese e funzione. Non abilitare l’accesso prima dei controlli. OpenAI under-18 guidance richiede ZDR prima di trattare dati personali di minori sotto 13 anni o sotto l’età applicabile del consenso digitale. ZDR non verificato. https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance
+Il founder conferma che l’organizzazione OpenAI esaminata è quella di produzione. Scelta attuale di non addestrare modelli generali con dati personali degli utenti. Verificare anche pipeline interne e condizioni dei fornitori. Eventuali cambiamenti richiedono valutazione preventiva, informativa e consenso ove necessario.
